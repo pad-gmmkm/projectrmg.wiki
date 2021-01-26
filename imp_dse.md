@@ -79,10 +79,22 @@ Folgende Daten werden von Google z.B. erhoben, die der Anbieter im Zusammenhang 
 
 Auf diese Datenerhebung von Google, haben wir keinen Einfluss und sind dafür auch nicht verantwortlich. Wir verarbeiten diese bereitgestellten Daten, so wie es im Google Play Store dem Entwickler zu analytischen Zwecken angeboten wird. Wir geben diese Daten auch nicht an Dritte weiter.
 ## Ihre Verwendung der App bei personenbezogenen Daten durch App-Berechtigungen:
-Es sind folgende App-Berechtigungen_ für die Nutzung der App notwendig.
-*	Speicher
+Es sind _folgende App-Berechtigungen_ für die Nutzung der App notwendig.
 *	Kamera
 *	Mikrofon
+*	Speicher
+
+
+Kamera: Wird benötigt, um auf die Kamera des Smartphones zuzugreifen.
+
+Mikrofon: Wird benötigt, um Sprachaufnahmen aufzeichnen zu können. 
+
+Speicher: _Speicher lesen_ und _Speicher schreiben_ wird genutzt um Dateien auf dem Smartphone auszulesen und zu erstellen. 
+
+Für folgende Funktionen:
+*  Ordnerstruktur erstellen und auslesen
+*  Aufgenommene Kamerabilder abspeichern und auslesen
+*  Aufgenommene Sprachnachrichten abspeichern und auslesen
 
 
 ## Datenrecht / Widerspruchsrecht:
